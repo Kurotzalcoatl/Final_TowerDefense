@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2045472b15404c94b956d868e061262a, type: 3}
+  m_Name: Enemigo 3
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: General pollon
+  maxHealth: 20
+  moveSpeed: 7
+  damage: 3
+  prefab: {fileID: 1393171486019417373, guid: 936b9d0c3e3355944a970f6b3db99dba, type: 3}
